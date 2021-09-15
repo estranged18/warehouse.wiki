@@ -1,1 +1,1 @@
-Welcome to the warehouse wiki!
+Documentazione del progetto Warehouse
