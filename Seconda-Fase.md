@@ -3,7 +3,7 @@ L'ultima fase del [workflow](https://github.com/estranged18/warehouse/blob/maste
 
 ![](https://imgur.com/oSyNwxZ.png)
 
-JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin), che esegue build e push dell'immagine tramite il comando: `mvn compile jib:build`, dopo aver effettuato il login su Docker Hub. 
+JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib), che esegue build e push dell'immagine tramite il comando: `mvn compile jib:build`, dopo aver effettuato il login su Docker Hub. 
 
 Jib svolge questa operazione senza necessita' di avere Docker installato sulla propria macchina, quindi non ha bisogno del Docker dameon, ne' di un _Dockerfile_ con instruzioni da seguire.
 
