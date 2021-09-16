@@ -1,4 +1,11 @@
 # Build dell'immagine Docker.
-L'ultima fase del workflow analizzato nella sezione precedente: `build-docker-image`, si occupa di costruire l'immagine docker dell'applicazione e di pubblicarla su [Docker Hub](https://hub.docker.com/). Questa operazione permette di rendere costantemente disponibile in cloud l'ultima versione stabile del software.
+L'ultima fase del workflow analizzato nella sezione precedente: `build-docker-image`, si occupa di costruire l'immagine Docker dell'applicazione e di pubblicarla su [Docker Hub](https://hub.docker.com/). Questa operazione permette di rendere costantemente disponibile in cloud l'ultima versione stabile del software.
 
-JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin) per effettuare il build dell'immagine e' sufficiente eseguire il comando 
+![](https://imgur.com/oSyNwxZ.png)
+
+JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin), che puo' eseguire questa operazione tramite il comando: `mvn compile jib:build`, dopo aver effettuato il login su Docker Hub.
+
+# Messa in produzione su Docker.
+Una volta scaricata l'immagine di Warehouse e' sufficiente lanciare il [Docker-Compose](https://github.com/estranged18/warehouse/blob/master/src/main/docker/app.yml) per avviare l'applicazione in modalita' _produzione_ all'interno di un container. Il compose si occupera' di scaricare e installare anche l'immagine del database PostgresSQL in un container e collegarli insieme.
+
+
