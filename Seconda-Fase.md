@@ -1,5 +1,5 @@
 # Build dell'immagine Docker.
-L'ultima fase del workflow analizzato nella sezione precedente: `build-docker-image`, si occupa di costruire l'immagine Docker dell'applicazione e di pubblicarla su [Docker Hub](https://hub.docker.com/). Questa operazione permette di rendere costantemente disponibile in cloud l'ultima versione stabile del software.
+L'ultima fase del [workflow](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml)analizzato nella sezione precedente: `build-docker-image`, si occupa di costruire l'immagine Docker dell'applicazione e di pubblicarla su [Docker Hub](https://hub.docker.com/). Questa operazione permette di rendere costantemente disponibile in cloud l'ultima versione stabile del software.
 
 ![](https://imgur.com/oSyNwxZ.png)
 
