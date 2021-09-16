@@ -10,7 +10,7 @@ Una volta scaricata l'immagine di Warehouse e' sufficiente lanciare il [Docker-C
 
 Il Compose si occupera' di scaricare e installare anche l'immagine del database PostgresSQL in un altro container e collegarlo a quello contente l'applicazione, tramite il comando: `$docker-compose -f <PATH>/file-compose.yml up`.
 
-![](https://imgur.com/3fUGe69)
+![](https://imgur.com/3fUGe69.png)
 
 
 
