@@ -3,7 +3,7 @@ L'ultima fase del [workflow](https://github.com/estranged18/warehouse/blob/maste
 
 ![](https://imgur.com/oSyNwxZ.png)
 
-JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin), che puo' eseguire questa operazione tramite il comando: `mvn compile jib:build`, dopo aver effettuato il login su Docker Hub.
+JHipster mette a disposizione dello sviluppatore il plugin [Jib](https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin), che esegue build e push dell'immagine tramite il comando: `mvn compile jib:build`, dopo aver effettuato il login su Docker Hub.
 
 # Messa in produzione su Docker.
 Una volta scaricata l'immagine di Warehouse e' sufficiente lanciare il [Docker-Compose](https://github.com/estranged18/warehouse/blob/master/src/main/docker/app.yml) per avviare l'applicazione in modalita' _produzione_ all'interno di un container. 
