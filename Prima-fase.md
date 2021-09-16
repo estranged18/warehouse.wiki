@@ -19,4 +19,6 @@ I jobs del workflow sono i seguenti:
     simulando l'interazione tra utente e interfaccia, come click di bottoni, inserimento di dati, ecc. `npm run e2e`
 * Esecuzione dei test di integrazione e controllo dei risultati finalizzato ad assicurare il rispetto dei criteri di qualita'. `mvn verify`
 
+# Rilascio del software.
 
+Dopo che i test sono stati superati e le modifiche integrate al sorgente, viene rilasciata una nuova [versione](https://github.com/estranged18/warehouse/releases) del software e pubblicato il pacchetto contenente il JAR nella sezione [packages](https://github.com/estranged18?tab=packages&repo_name=warehouse) di GitHub.
