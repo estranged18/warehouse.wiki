@@ -6,5 +6,5 @@ Tramite [JHipster](https://www.jhipster.tech/) e' stata creata una applicazione 
 Il sorgente generato e' stato compilato ed eseguito in locale, sono stati effettuati test di unita' e test end-to-end.
 
 # Implementazione di una pipeline CI/CD per Warehouse.
-Il sorgente e' stato caricato sulla [repository](https://github.com/estranged18/warehouse) e tramite le GitHub actions hos viluppato un workflow che automatizza le procedure di CI/CD; ad ogni commit sul master branch vengono eseguiti i seguenti task:
+Il sorgente e' stato caricato sulla [repository](https://github.com/estranged18/warehouse) e tramite le GitHub actions ho sviluppato un [workflow](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml) per la Continuous Integration. Ad ogni commit sul master branch viene eseguita in modo automatico una sequenza di test e soltanto se tutti gli step hanno esito positivo, le modifiche vengono integrate al sorgente sul repository.
 * 
