@@ -13,6 +13,7 @@ Il sorgente dell'applicazione e' stato caricato sul [repository](https://github.
 I jobs del workflow sono i seguenti:
 * Compilazione del codice ed esecuzione di un set di test di unita' per mezzo del plugin [Maven Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/). `mvn test`:
 * Questi tre jobs vengono lanciati in parallelo.
-  * Esecuzione dei test automatici sul front-end con il framework Jest. `npm run test`
+  * Esecuzione dei test automatici sul front-end con il framework [Jest](https://jestjs.io/). `npm run test`
   * Build del codice compilato e generazione del JAR eseguibile. `mvn package`
-  * Esecuzione di una sequenza di test end-to-end con il plugin Cypress; `npm run e2e`
+  * Esecuzione dei test end-to-end con il plugin [Cypress](https://www.cypress.io/); vengono testate le funzionalita' dell'applicazione 
+    simulando l'interazione tra utente e interfaccia, come click di bottoni, inserimento di dati, ecc. `npm run e2e`
