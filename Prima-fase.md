@@ -23,3 +23,5 @@ I jobs del workflow sono i seguenti:
 
 Dopo che i test sono stati superati e le modifiche integrate al sorgente, viene rilasciata una nuova [versione](https://github.com/estranged18/warehouse/releases) del software e pubblicato il pacchetto contenente il JAR nella sezione [packages](https://github.com/estranged18?tab=packages&repo_name=warehouse) di GitHub.
 Questa operazione viene eseguita attivando manualmente un [workflow](https://github.com/estranged18/warehouse/blob/master/.github/workflows/release-and-publish-%5Bmaster%5D.yml) dedicato, che deve essere modificato preventivamente aggiungendo il corretto [numero di versione](https://semver.org/) e specificando nel body quali modifiche sono state apportate in questa versione.
+
+![](https://imgur.com/BdFXL40.png)
