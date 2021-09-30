@@ -1,4 +1,4 @@
-La terza fase prevede la messa in produzione su un ambiente cloud scalabile, che permetta all'applicazione di essere raggiungibile in qualunque momento da un utente esterno, attraverso uno specifico URL.
+La terza fase prevede la messa in produzione su un ambiente cloud scalabile, che permetta all'applicazione di essere raggiungibile in qualunque momento da un utente esterno, attraverso uno specifico [URL](http://warehouse-dev.eba-kmvc9yxy.eu-west-1.elasticbeanstalk.com/).
 
 # Esecuzione di Warehouse su cloud AWS
 
