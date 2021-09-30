@@ -16,3 +16,5 @@ Tramite il servizio AWS Elastic Beanstalk e' stato configurato il seguente ambie
 Il deployment dell'applicazione su Elastic Beanstalk viene eseguito in modo automatico tramite una [specifica](https://github.com/einaregilsson/beanstalk-deploy) GitHub Action, soltanto se tutti i test di unita' e di integrazioni degli step precedenti hanno avuto esito positivo.
 
 ![](https://imgur.com/1nKQfqv.png)
+
+La action deve generare un bundle contenente il file .JAR e un Procfile (privo di estensione), che indica le coordinate da passare all'ambiente per eseguire correttamente l'applicazione in cloud.
