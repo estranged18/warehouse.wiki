@@ -5,4 +5,5 @@ In questo modo l'utente esterno potra' raggiungere l'applicazione in qualsiasi m
 
 Tramite il servizio AWS Elastic Beanstalk e' stato configurato il seguente ambiente di esecuzione:
 
-*  Un'istanza EC2 di tipo _T2.micro_ scalabile fino a 4 macchine.
+*  Una macchina EC2 di tipo _T2.micro_ scalabile on demand, da una a quattro istanze.
+* 
