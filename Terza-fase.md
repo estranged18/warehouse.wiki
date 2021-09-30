@@ -6,4 +6,4 @@ In questo modo l'utente esterno potra' raggiungere l'applicazione in qualsiasi m
 Tramite il servizio AWS Elastic Beanstalk e' stato configurato il seguente ambiente di esecuzione:
 
 *  Una macchina EC2 di tipo _T2.micro_ scalabile on demand fino a quattro istanze.
-* 
+* Un database PostgreSQL istanziato tramite il servizio RDS, all'interno dell'ambiente stesso. Il database é in esecuzione su una macchina di tipo _t3.micro_.
