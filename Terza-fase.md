@@ -1,5 +1,5 @@
 La terza fase prevede la messa in produzione di Warehouse su ambiente cloud scalabile, e l'integrazione dello step di deployment automatico alla CI/CD pipeline di GitHub. <br />
-In questo modo l'utente esterno potra' raggiungere l'applicazione in qualsiasi momento, attraverso uno specifico URL e avere sempre a disposizione l'ultima versione disponibile.
+Secondo questo approccio, ogni modifica che viene apportata al software e' disponibile in produzione entro pochi minuti dal commitment e l'utente finale puo' accedere all'ultima versione dell'applicazione in qualsiasi momento, attraverso uno specifico URL.
 
 # Esecuzione di Warehouse su cloud AWS
 
