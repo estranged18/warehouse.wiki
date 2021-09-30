@@ -19,5 +19,7 @@ Il deployment dell'applicazione su Elastic Beanstalk viene eseguito in modo auto
 
 La Action deve generare un bundle contenente il file _.JAR_ e un [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile) (privo di estensione), che indica le coordinate da passare all'ambiente per eseguire correttamente l'applicazione in cloud:
 - Porta di ascolto del server.
-- URL su cui si trova il database da connettere all'applicazione.
+- URL di riferimento del database da connettere all'applicazione.
 - Username e password di accesso al database.
+
+Al termine della procedura sara' possibile 
