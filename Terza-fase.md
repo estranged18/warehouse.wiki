@@ -17,4 +17,4 @@ Il deployment dell'applicazione su Elastic Beanstalk viene eseguito in modo auto
 
 ![](https://imgur.com/1nKQfqv.png)
 
-La Action deve generare un bundle contenente il file .JAR e un Procfile (privo di estensione), che indica le coordinate da passare all'ambiente per eseguire correttamente l'applicazione in cloud.
+La Action deve generare un bundle contenente il file _.JAR_ e un Procfile (privo di estensione), che indica le coordinate da passare all'ambiente per eseguire correttamente l'applicazione in cloud.
