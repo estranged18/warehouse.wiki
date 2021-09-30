@@ -23,3 +23,5 @@ La Action deve generare un bundle contenente il file _.JAR_ e un [Procfile](http
 - Username e password di accesso al database.
 
 Al termine della procedura sara' possibile 
+
+![](https://imgur.com/wJRBnv3.png)
