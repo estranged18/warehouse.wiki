@@ -1,1 +1,1 @@
-in progress
+# Esecuzione di Warehouse su cloud AWS
