@@ -22,6 +22,6 @@ La Action deve generare un bundle contenente il file _.JAR_ e un [Procfile](http
 - URL di riferimento del database da connettere all'applicazione.
 - Username e password di accesso al database.
 
-Al termine della procedura sara' possibile 
+Al termine della procedura, l'ambiente eseguira' l'ultima versione dell'applicazione, ovvero quella che e' appena stata distribuita.
 
 ![](https://imgur.com/wJRBnv3.png)
