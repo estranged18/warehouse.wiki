@@ -8,4 +8,4 @@ Affinche' sia possibile effettuare operazioni come il deploy su AWS, oppure il c
 
 In questo modo, ogni volta che sara' necessario inserire il valore di una di queste informazioni, bastera' scrivere la variabile relativa ad esso:
 
-![](https://imgur.com/uvmhQIU.png)
+![](https://imgur.com/5mDO6Yi.png)
