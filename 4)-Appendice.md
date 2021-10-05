@@ -23,6 +23,10 @@ Per contribuire allo sviluppo dell'applicazione e' sufficiente proporre le modif
 - [package.json](https://github.com/estranged18/warehouse/blob/master/package.json):   _... "version": "x.y.z-SNAPSHOT", ..._
 - [pom.xml](https://github.com/estranged18/warehouse/blob/master/pom.xml):             _... <version>x.y.z-SNAPSHOT</version> ..._
 - [java-CI-CD-with-maven-[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml):
-- - _... run: zip -j vx.y.z-SNAP.zip Procfile target/warehouse-x.y.z-SNAPSHOT.jar ..._
-- - _... version_label: vx.y.z-SNAPSHOT ..._
-- - _... deployment_package: v0.0.7-SNAP.zip ..._
+  - _... run: zip -j vx.y.z-SNAP.zip Procfile target/warehouse-x.y.z-SNAPSHOT.jar ..._
+  - _... version_label: vx.y.z-SNAPSHOT ..._
+  - _... deployment_package: vx.y.z-SNAP.zip ..._
+- [release-and-publish-[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/release-and-publish-%5Bmaster%5D.yml):
+  - _... tag_name: x.y.z-SNAPSHOT ..._
+  - _... release_name: Warehouse x.y.z-SNAPSHOT ..._
+  - Inserire le modifiche effettuate nel _body_
