@@ -3,3 +3,5 @@
 Un aspetto importante per la sicurezza del progetto é quello dell'esposizione di dati sensibili all'interno dei file della repository.
 
 Affinche' sia possibile effettuare operazioni come il deploy su AWS, oppure il caricamento dell'immagine dell'applicazione su Docker Hub, e' necessario autenticarsi tramite le credenziali associate all'account del relativo servizio. Questa problematica e' stata trattata attraverso l'utilizzo dei [GitHub Secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets):
+
+![](https://imgur.com/qhgThEh.png)
