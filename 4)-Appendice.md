@@ -16,4 +16,4 @@ Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/es
 
 ![](https://imgur.com/RM9Tqq8.png) 
 
-# Fase preliminare
+# Istruzioni per l'uso del progetto
