@@ -8,7 +8,7 @@ Affinche' sia possibile effettuare operazioni come il deploy su AWS, oppure il c
 
 ![](https://imgur.com/qhgThEh.png)
 
-In questo modo, ogni volta che sara' necessario inserire il valore di una di queste informazioni, bastera' scrivere la variabile relativa ad esso. <br /> E' possibile notare questa pratica nell'immagine seguente, estratta del file [_.yml_](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml) che gestisce la pipeline CI/CD.
+In questo modo, ogni volta che sara' necessario inserire il valore di una di queste informazioni, bastera' scrivere il secret relativo ad esso. <br /> E' possibile notare questa pratica nell'immagine seguente, estratta del file [_.yml_](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml) che gestisce la pipeline CI/CD.
 
 ![](https://imgur.com/5mDO6Yi.png)
 
