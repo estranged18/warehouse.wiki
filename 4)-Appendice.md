@@ -12,4 +12,6 @@ In questo modo, ogni volta che sara' necessario inserire il valore di una di que
 
 ![](https://imgur.com/5mDO6Yi.png)
 
-Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile). Il Procfile contiene tutte le informazioni necessarie per l'esecuzione dell'applicazione nell'environment Elastic Beanstalk.
+Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile). Il Procfile contiene tutte le informazioni necessarie per l'esecuzione dell'applicazione nell'environment Elastic Beanstalk: la porta di ascolto del server, l'URL di connessione al database RDS e le credenziali di accesso al database stesso. Queste informazioni sono state salvate in un set di variabili di ambiente e sostituite con esse all'interno del file.
+
+![](https://imgur.com/RM9Tqq8.png) 
