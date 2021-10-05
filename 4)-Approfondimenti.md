@@ -1,3 +1,5 @@
 # Sicurezza
 
-La questione della sicurezza è stata trattata evitando di esporre dati sensibili nei file della repository. 
+Un aspetto importante della sicurezza del progetto é quello dell'esposizione di dati sensibili.
+
+Affinché la pipeline CI/CD 
