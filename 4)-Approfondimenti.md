@@ -6,4 +6,5 @@ Affinche' sia possibile effettuare operazioni come il deploy su AWS, oppure il c
 
 ![](https://imgur.com/qhgThEh.png)
 
-In questo modo, ogni volta che e' necessario inserire 
+In questo modo, ogni volta che sara' necessario inserire il valore di una di queste informazioni, bastera' scrivere la variabile relativa ad esso:
+
