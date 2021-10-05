@@ -20,5 +20,9 @@ Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/es
 
 Per contribuire allo sviluppo dell'applicazione e' sufficiente proporre le modifiche da integrare al sorgente tramite l'operazione di [Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), ma prima di effettuare la richiesta e' necessario modificare i seguenti file aggiornando correttamente il numero di versione, al fine di garantire la coerenza dell'intero sistema:
 - [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile):           _... warehouse-x.y.z-SNAPSHOT.jar_
-- [package.json](https://github.com/estranged18/warehouse/blob/master/package.json):   _"... "version": "x.y.z-SNAPSHOT", ..._
+- [package.json](https://github.com/estranged18/warehouse/blob/master/package.json):   _... "version": "x.y.z-SNAPSHOT", ..._
 - [pom.xml](https://github.com/estranged18/warehouse/blob/master/pom.xml):             _... <version>x.y.z-SNAPSHOT</version> ..._
+- [java-CI-CD-with-maven-[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/java-CI-CD-with-maven-%5Bmaster%5D.yml):
+- - _... run: zip -j vx.y.z-SNAP.zip Procfile target/warehouse-x.y.z-SNAPSHOT.jar ..._
+- - _... version_label: vx.y.z-SNAPSHOT ..._
+- - _... deployment_package: v0.0.7-SNAP.zip ..._
