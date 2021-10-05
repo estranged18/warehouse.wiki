@@ -17,3 +17,7 @@ Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/es
 ![](https://imgur.com/RM9Tqq8.png) 
 
 # Istruzioni per l'uso del progetto
+
+Per contribuire allo sviluppo dell'applicazione e' sufficiente proporre le modifiche da integrare al sorgente tramite l'operazione di [Pull Request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), ma prima di effettuare la richiesta e' necessario modificare i seguenti file aggiornando correttamente il numero di versione, al fine di garantire la coerenza dell'intero sistema:
+- [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile): ~_...warehouse-x.y.z-SNAPSHOT.jar_~
+- [package.json](https://github.com/estranged18/warehouse/blob/master/package.json): ~_"..."version": "x.y.z-SNAPSHOT",_~
