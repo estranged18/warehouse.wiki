@@ -12,3 +12,4 @@ In questo modo, ogni volta che sara' necessario inserire il valore di una di que
 
 ![](https://imgur.com/5mDO6Yi.png)
 
+Un altro file che contiene dati sensibili e' il [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile). Il Procfile contiene tutte le informazioni necessarie per l'esecuzione dell'applicazione nell'environment Elastic Beanstalk.
