@@ -6,7 +6,7 @@ Il compito di costruire i vari componenti dell'infrastruttura e collegarli tra l
 
 Il processo di [Infrastructure as Code (IaC)](https://en.m.wikipedia.org/wiki/Infrastructure_as_code) risponde all'esigenza di avere l'infrastruttura hardware sotto il controllo dello sviluppatore, quindi sotto forma di codice sorgente versionabile e distribuibile.
 
-In questa fase é stato ricreato attraverso il software IaC [Terraform](https://www.terraform.io/) di _HashiCorp_, l'ambiente precedentemente generato con Elastic Beanstalk, . Il codice dell'infrastruttura é consultabile nella resooitory [terraform-warehouse](https://github.com/estranged18/terraform-warehouse).
+In questa fase é stato ricreato attraverso il software IaC [Terraform](https://www.terraform.io/) di _HashiCorp_, l'ambiente precedentemente generato con Elastic Beanstalk, . Il codice dell'infrastruttura é consultabile nel repository [terraform-warehouse](https://github.com/estranged18/terraform-warehouse).
 
 
 
