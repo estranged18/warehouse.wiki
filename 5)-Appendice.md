@@ -28,4 +28,7 @@ Per contribuire allo sviluppo dell'applicazione e' sufficiente proporre le modif
   - _... tag_name: x.y.z-SNAPSHOT ..._
   - _... release_name: Warehouse x.y.z-SNAPSHOT ..._
   - Nella sezione _body_ e' possibile descrivere i cambiamenti apportati alla nuova versione da rilasciare.
+- [elastic-beanstalk-deploy[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/elastic-beanstalk-deploy-%5Bmaster%5D.yml)
+  - _...
+
 
