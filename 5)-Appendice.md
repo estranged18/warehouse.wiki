@@ -20,7 +20,7 @@ Per contribuire allo sviluppo dell'applicazione e' sufficiente proporre le modif
 - [Procfile](https://github.com/estranged18/warehouse/blob/master/Procfile):           _... warehouse-x.y.z-SNAPSHOT.jar_
 - [package.json](https://github.com/estranged18/warehouse/blob/master/package.json):   _... "version": "x.y.z-SNAPSHOT", ..._
 - [pom.xml](https://github.com/estranged18/warehouse/blob/master/pom.xml):             _... <version>x.y.z-SNAPSHOT</version> ..._
-- [elastic-beanstalk-deploy[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/elastic-beanstalk-deploy-%5Bmaster%5D.yml)
+- [elastic-beanstalk-deploy-[master].yml](https://github.com/estranged18/warehouse/blob/master/.github/workflows/elastic-beanstalk-deploy-%5Bmaster%5D.yml)
   - _... run: zip -j vx.y.z-SNAP.zip Procfile target/warehouse-x.y.z-SNAPSHOT.jar ..._
   - _... version_label: vx.y.z-SNAPSHOT ..._
   - _... deployment_package: vx.y.z-SNAP.zip ..._
